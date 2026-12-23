@@ -20,7 +20,11 @@ The system combines a desktop control interface with an **XIAO ESP32-S3**, **BTS
 
 ## 🎥 Working Demo
 
-PASTE-YOUR-GITHUB-VIDEO-URL-HERE
+
+
+https://github.com/user-attachments/assets/9bd769b4-fb59-46bc-899d-6f29ddbea344
+
+
 
 ## 📁 Project Structure
 
@@ -187,7 +191,7 @@ Responsibilities include:
 
 A test recording demonstrating the carriage control system during testing.
 
-▶️ **[Watch `carriage_testing.mp4`](carriage_testing.mp4)**
+▶️ **[Watch `carriage_testing.mp4`](https://github.com/curi0sity722/carriage-control-/blob/main/video_demo/carriage_working.mp4)**
 
 ---
 
@@ -254,25 +258,3 @@ This makes the system easier to modify and extend for additional automation feat
 
 ---
 
-## Future Improvements
-
-Potential extensions include:
-
-* Position feedback using an encoder
-* Closed-loop speed control
-* Automatic welding sequence control
-* Real-time carriage position tracking
-* Acceleration / deceleration profiles
-* Limit-switch integration
-* Emergency-stop input
-* Weld-machine synchronization
-* Recipe-based welding parameters
-* Data logging and process monitoring
-
----
-
-## License
-
-This project is provided for **engineering, development, and experimental purposes**.
-
-Add an appropriate license here if you intend to make the project open source.
