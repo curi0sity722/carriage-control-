@@ -1,0 +1,4 @@
+# Python 3.12.3
+
+PyQt5==5.15.10
+pyserial==3.5
